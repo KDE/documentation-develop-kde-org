@@ -45,6 +45,8 @@ If you get stuck while running the first command, be sure to look at our [guide 
 
 If you get stuck while running the second command, it’s most likely a code issue that is in need of fixing.
 
+To run the software you just built, see [Running the built software]({{< ref "#running" >}}).
+
 To run tests, do:
 
 ```bash
@@ -457,6 +459,28 @@ All of these paths and more are standardized in KDE software that uses the [KDEI
 
 * `EXECROOTDIR` the same as the prefix, so `/usr` or `c:/Program Files/$PROJECT_NAME`
 * `DATAROOTDIR` the same as `/usr/share` on Linux or `c:/Program Files/${PROJECT_NAME}/bin/data` on Windows
+
+### Running the built software {#running}
+
+KDE projects that use extra-cmake-modules put all of their executables in the `bin/` folder of the build directory, so you can run a program right after the build step, without installing it:
+
+```bash
+cmake -B build/ --install-prefix ~/.local
+cmake --build build/ --parallel
+./build/bin/myprogram
+```
+
+This works for many applications, but some programs still look for files such as plugins, QML modules or icons in their installed location. See [Making apps run uninstalled](https://community.kde.org/Guidelines_and_HOWTOs/Making_apps_run_uninstalled) for details. If a program fails to start or looks incomplete, install it and run the installed copy instead.
+
+After the install step, the executable is in the `bin/` folder of the install prefix, for example `~/.local/bin/myprogram`. When the prefix is not a system location like `/usr`, your shell session does not know where to find the installed files yet. The CMake configuration step (`cmake -B build/`) generates a `prefix.sh` script in the build directory that sets the environment variables needed for this, like `PATH`, `XDG_DATA_DIRS`, `QT_PLUGIN_PATH` and `QML2_IMPORT_PATH`. Source it, then run the program:
+
+```bash
+cmake --install build/
+source build/prefix.sh
+myprogram
+```
+
+The variables only apply to the terminal where you sourced the script, so source it again in every new terminal session.
 
 ### Changing the install prefix {#changing-prefix}
 
