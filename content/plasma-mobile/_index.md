@@ -12,7 +12,7 @@ layout: platform
     <div class="col">
       <h3>Kirigami API documentation</h3>
       <p>Learn how to create powerful, convergent user interfaces</p>
-      <div><a href="https://api.kde.org/frameworks/kirigami/html/" class="learn-more">Explore the docs</a></div>
+      <div><a href="https://api.kde.org/kirigami-index.html" class="learn-more">Explore the docs</a></div>
     </div>
     <div class="col d-flex flex-column">
       <h3>Plasma Mobile documentation</h3>
