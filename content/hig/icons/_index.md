@@ -103,7 +103,7 @@ For icons on parent menu items or buttons that open menus, use symbolism relevan
 
 
 ## Icons for list items
-For icons in the leading position, vary the icons between list items; don't use the same one for every item. If this is impossible, don't show any icons.
+For icons in the leading position, vary the icons between list items; don't use the same one for every or almost every item. If this is impossible, don't show any icons.
 
 For inline action buttons in the trailing position, use icons-only buttons with simple universal icons for obvious actions (delete, edit, etc.). Keep the number of buttons to two at most, and prefer zero to one. If this is impossible because each list item has many possible actions or complex actions that cannot be expressed with simple icons, don't use inline actions. Instead, push a sub-page with a rich UI when the user clicks on the list item.
 
