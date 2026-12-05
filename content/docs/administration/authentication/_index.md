@@ -10,7 +10,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ## Introduction
 
-Authentication generally runs through a technology called *Pluggable Authentication Modules*, or “PAM”. PAM is supported in Plasma’s Login Manager, screen locker, and Polkit authentication dialog, as well as many other non-KDE technologies.
+Authentication generally runs through a technology called [Pluggable Authentication Modules](https://man7.org/linux/man-pages/man8/PAM.8.html), or “PAM”. PAM is supported in Plasma’s Login Manager, screen locker, and Polkit authentication dialog, as well as many other non-KDE technologies.
 
 PAM uses configuration files (often referred to as “services”) that encode a set of rules that must be met in order for authentication to succeed. PAM services typically live in `/etc/pam.d/` or `/usr/lib/pam.d/` and are provided by your OS vendor, not KDE.
 
