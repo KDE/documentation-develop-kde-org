@@ -17,13 +17,17 @@ PAM uses configuration files (often referred to as “services”) that encode a
 This page describes how to configure which PAM-enabled authentication methods can be used in KDE software.
 
 {{< alert color="info" >}}
-If you only want or need to authenticate with a password, you can stop reading now.
+Authenticating with with a password always works. If this is all you need or want, nothing needs to be done, so you can stop reading now.
 {{< /alert >}}
 
 
 
 
 ## Enable multiple authentication methods on the lock screen
+{{< alert color="warning" >}}
+This feature only affects the lock screen, not the login screen.
+{{< /alert >}}
+
 {{< alert color="warning" >}}
 This feature is still experimental and may change in the future.
 {{< /alert >}}
