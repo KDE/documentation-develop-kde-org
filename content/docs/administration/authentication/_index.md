@@ -53,10 +53,10 @@ Smartcard=true
 Face=true
 ```
 
-**Each enabled secondary authentication method enabled must have its PAM service appropriately configured.** Read on to learn how to do that for each one:
+**Each enabled secondary authentication method must have its PAM service appropriately configured.** Read on to learn how to do that for each one:
 
 
-### Fingerprint authentication
+### Fingerprint
 The system must have an appropriate PAM service for authentication using a fingerprint reader — typically defined in `/etc/pam.d/kde-fingerprint` or `/usr/lib/pam.d/kde-fingerprint`.
 
 If this PAM service exists, do the following to turn on fingerprint authentication:
@@ -65,7 +65,7 @@ If this PAM service exists, do the following to turn on fingerprint authenticati
 - CLI: Run `fprintd-enroll` in a terminal window
 
 
-### Hardware 2-factor authentication dongle
+### Hardware dongle
 The system must have an appropriate PAM service for authentication using a hardware 2-factor authentication dongle such as a Nitrokey or Yubikey — typically defined in `/etc/pam.d/kde-u2f` or `/usr/lib/pam.d/kde-u2f`.
 
 If this PAM service exists, do the following to turn on authentication with a hardware 2-factor authentication dongle:
@@ -85,7 +85,7 @@ After setup, touch the device when using it to authenticate.
 {{< /alert >}}
 
 
-### Smart Card
+### Smart card
 {{< alert color="warning" >}}
 This is by far the most complicated authentication method to set up.
 
@@ -156,6 +156,6 @@ If the system has an appropriate PAM service for authentication using an infrare
 
 
 ## Multi-factor authentication or disabling password authentication
-Most PAM services to enable non-password methods of authentication make them secondary and optional, so users can always authenticate with a password in addition to any of the secondary methods.
+Most PAM services for non-password methods of authentication are configured to make them secondary and optional, so users can always authenticate with a password in addition to any of the secondary methods.
 
 To disable password authentication or require multiple sources of authentication, the PAM services themselves must be edited accordingly. Instructions for doing so are beyond the scope of this document. To begin learning how to configure PAM services, take a look at the manual pages for [PAM](https://man7.org/linux/man-pages/man8/PAM.8.html) and [pam.conf](https://man7.org/linux/man-pages/man5/pam.conf.5.html).
