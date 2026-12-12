@@ -234,3 +234,17 @@ Prefer whole words when writing out units, unless space is extremely limited (e.
 **Better**: 200 milliseconds
 
 See also the lists of accepted abbreviations for [SI units](https://en.wikipedia.org/wiki/International_System_of_Units) and [US customary](https://en.wikipedia.org/wiki/United_States_customary_units) units.
+
+
+## Fonts
+Mention the point size before the font family and style. Don't pluralize “pt”.
+
+**Bad**: Noto Sans 10pt
+
+**Bad**: Bold Noto Sans 10pts
+
+**Bad**: Noto Sans Bold 10pts
+
+**Good**: 10pt Noto Sans
+
+**Good**: 10pt Noto Sans Bold
